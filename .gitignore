@@ -1,0 +1,61 @@
+# Java / Maven
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA / JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build/Reports
+/.flattened-pom.xml
+/site/
+/hs_err_pid*
+
+# Test reports (generated)
+/surefire-reports/
+/failsafe-reports/
+
+# Docker
+*.orig
+
+# Node (if any UI assets appear later)
+node_modules/
+
+# --- Repo minimal: additions ---
+# Local env files (do not commit secrets)
+.env
+.env.*
+# But keep a tracked sample
+!/.env.example
+
+# Documents/evidences (keep outside the repo or in release assets)
+*.pdf
+*.ppt
+*.pptx
+*.doc
+*.docx
+*.zip
+*.7z
+*.rar
+
+# Exported test results (human-friendly exports, not source)
+Test Results - *.html
+Test Results - *.txt
+
+# Editors
+.vscode/

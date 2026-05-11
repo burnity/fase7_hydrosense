@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/consumo-resumo-schema.json",
+  "title": "Resumo de Consumo",
+  "type": "object",
+  "required": ["unidadeId", "endereco", "consumoTotalM3", "numeroLeituras"],
+  "properties": {
+    "unidadeId": { "type": "integer" },
+    "endereco": { "type": "string" },
+    "consumoTotalM3": { "type": "number" },
+    "numeroLeituras": { "type": "integer" },
+    "mediaDiariaM3": { "type": ["number", "null"] },
+    "alertasAtivos": { "type": ["integer", "null"] }
+  },
+  "additionalProperties": true
+}

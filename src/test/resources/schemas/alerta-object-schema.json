@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/alerta-object-schema.json",
+  "title": "AlertaResponseDTO",
+  "type": "object",
+  "required": ["id", "unidadeId", "tipoAlerta", "status"],
+  "properties": {
+    "id": { "type": "integer" },
+    "unidadeId": { "type": "integer" },
+    "leituraId": { "type": ["integer", "null"] },
+    "tipoAlerta": { "type": "string" },
+    "mensagem": { "type": ["string", "null"] },
+    "status": { "type": "string", "enum": ["ATIVO", "RESOLVIDO", "IGNORADO"] },
+    "dataCriacao": { "type": ["string", "null"], "format": "date-time" },
+    "dataResolucao": { "type": ["string", "null"], "format": "date-time" }
+  },
+  "additionalProperties": true
+}

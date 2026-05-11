@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/auth-response-schema.json",
+  "title": "AuthResponse",
+  "type": "object",
+  "required": ["token", "type", "email", "nome"],
+  "properties": {
+    "token": { "type": "string", "minLength": 1 },
+    "type": { "type": "string", "const": "Bearer" },
+    "email": { "type": "string", "format": "email" },
+    "nome": { "type": "string", "minLength": 1 }
+  },
+  "additionalProperties": true
+}

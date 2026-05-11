@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/leituras-list-schema.json",
+  "title": "Lista de Leituras",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "unidadeId", "volumeM3"],
+    "properties": {
+      "id": { "type": "integer" },
+      "unidadeId": { "type": "integer" },
+      "volumeM3": { "type": "number" },
+      "dataHoraLeitura": { "type": ["string", "null"], "format": "date-time" },
+      "fonteLeitura": { "type": ["string", "null"] },
+      "observacao": { "type": ["string", "null"] }
+    },
+    "additionalProperties": true
+  }
+}
