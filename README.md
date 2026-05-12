@@ -2,13 +2,13 @@
 
 Este repositório contém o projeto de automação de testes E2E e de API para o ecossistema HydroSense, uma solução focada em monitoramento hídrico e sustentabilidade (ESG). O objetivo é garantir a integridade das regras de negócio, segurança e contratos das APIs por meio de uma esteira de QA robusta (local e CI/CD).
 
-## 🚀 Requisitos atendidos na entrega
+Requisitos atendidos na entrega
 - Escrita BDD: 13 cenários de teste em Gherkin (superando o mínimo exigido de 3).
 - Testes de API com REST Assured: validação de Status Code, corpo (JSON) e contratos por JSON Schema em todas as rotas principais (Auth, Unidades, Leituras e Alertas).
 - Containerização: Docker e Docker Compose para subir o banco PostgreSQL e a aplicação (opcional) em ambiente isolado.
 - CI/CD: Pipeline no GitHub Actions executando todos os cenários a cada push/PR na branch principal, publicando relatórios como artefatos.
 
-## 🛠️ Tecnologias utilizadas
+ Tecnologias utilizadas
 - Java 17 / Spring Boot 3
 - Cucumber (BDD)
 - REST Assured & JSON Schema Validator
